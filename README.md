@@ -1,4 +1,7 @@
 # Vigilante de vulnerabilidades
+> Proyecto en equipo del Blue Mustache Team (CIFP Somorrostro, especialización en IA y Big Data) con [@itsguzman48](https://github.com/itsguzman48) y [@Sendoa6](https://github.com/Sendoa6). Repositorio original con todas las Pull Requests y revisiones: [ai-somorrostro/BlueMoustacheTeam](https://github.com/ai-somorrostro/BlueMoustacheTeam).
+
+
 
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-9.5.5-005571?logo=elasticsearch)
 ![Kibana](https://img.shields.io/badge/Kibana-9.5.5-E8478B?logo=kibana)
